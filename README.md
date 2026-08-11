@@ -1,11 +1,15 @@
-# atividade
+# Projeto Inicial - Hello World
 
-# Meu Projeto Inicial
+Este repositório foi criado para a entrega da atividade acadêmica no Blackboard.
 
-projeto criado para a atividade da faculdade.
+## Descrição do Projeto
+O objetivo deste projeto é demonstrar a criação de uma estrutura básica de repositório no GitHub contendo um arquivo de página web simples e esta documentação.
 
-## Descrição
-O projeto consiste em uma página HTML simples que exibe a mensagem "Hello, World!" na tela.
+## Estrutura do Repositório
+* HelloWorld.html: Página HTML contendo a estrutura inicial do código e a mensagem de boas-vindas.
+* readme.md: Documentação descritiva do projeto e suas instruções.
 
 ## Como Executar
-Basta abrir o arquivo HelloWorld.html em qualquer navegador web.
+1. Clone este repositório para a sua máquina local.
+2. Navegue até a pasta do projeto.
+3. Abra o arquivo HelloWorld.html em qualquer navegador web de sua preferência (Chrome, Edge, Firefox, etc.).
