@@ -1,1 +1,3 @@
 # atividade
+
+print("hello word")
